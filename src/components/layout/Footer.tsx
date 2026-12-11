@@ -54,6 +54,7 @@ const linkColumns = [
     title: "Discover",
     links: [
       ["Selected work", "#work"],
+      ["Free audit", "/audit"],
       ["Internship program", "#internship"],
       ["Contact us", "#contact"],
     ],
